@@ -1,5 +1,3 @@
-# Requirements
-
 Deployer is a complex application and has several requirements.
 
 - [PHP](http://www.php.net) 5.6.4+ or newer
