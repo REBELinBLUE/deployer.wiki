@@ -82,13 +82,76 @@ Below are a couple of examples, nginx is the preferred method
 
 ### Nginx example
 
-See [nginx.conf](/docs/examples/nginx.conf) for an example Nginx configuration file.
+```nginx
+upstream websocket {
+    # If you are using SSL, make sure the upstream server name
+    # corresponds to the certificate's server name(s).
+    server 127.0.0.1:6001;
+}
+
+server {
+    listen 80;
+    server_name deployer.app;
+    root "/var/www/deployer/public";
+    charset utf-8;
+
+    access_log off;
+    error_log  /var/log/nginx/deployer.app-error.log error;
+
+    sendfile off;
+
+    client_max_body_size 100m;
+
+    location / {
+        index index.php;
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location ~ \.php$ {
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+        fastcgi_pass unix:/var/run/php/php7.0-fpm.sock;
+        fastcgi_index index.php;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_intercept_errors off;
+        fastcgi_buffer_size 16k;
+        fastcgi_buffers 4 16k;
+    }
+
+    location /socket.io {
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_http_version 1.1;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header Host $host;
+        # if you are using SSL, below line should be 'proxy_pass https://websocket;'
+        proxy_pass http://websocket;
+    }
+
+    location ~* /\.(?!well-known\/) {
+        deny all;
+    }
+}
+```
 
 ### Apache example
 
 For Apache, you can use a standard virtual host, as long as your server supports PHP, `AllowOverride` is on and `mod_rewrite` is enabled.
 
-See [apache.conf](/docs/examples/apache.conf) for an example Apache configuration file.
+```apache
+<VirtualHost *:80>
+    ServerName deployer.app
+    DocumentRoot "/var/www/deployer/public"
+
+    DirectoryIndex index.php
+
+    <Directory "/var/www/deployer/public">
+        AllowOverride all
+    </Directory>
+
+    ErrorLog "/var/log/apache2/deployer.app-error.log"
+</VirtualHost>
+```
 
 ## Finalising setup
 
@@ -138,7 +201,47 @@ $ php artisan queue:work --queue=deployer-default --sleep=3 --tries=1 --daemon
 
 Therefore, it is recommended that you use [Supervisor](http://supervisord.org) to automatically keep these processes running. It always has the advantage of allowing you to run multiple queue listeners at a time, so enabling multiple deployments to run concurrently.
 
-To setup supervisor you will need to create `/etc/supervisor/conf.d/deployer.conf`, see [supervisor.conf](/docs/examples/supervisor.conf) for an example configuration file.
+To setup supervisor you will need to create `/etc/supervisor/conf.d/deployer.conf` with the following content
+
+```ini
+[program:deployer]
+command=php artisan queue:work --queue=deployer-high,deployer-low --sleep=3 --tries=1 --daemon
+directory=/var/www/deployer
+process_name=queue_%(process_num)s
+numprocs=3
+numprocs_start=0
+stdout_logfile=/var/log/supervisor/deployer-%(process_num)s-stdout.log
+stderr_logfile=/var/log/supervisor/deployer-%(process_num)s-stderr.log
+stderr_logfile_maxbytes=1MB
+stdout_logfile_maxbytes=1MB
+redirect_stderr=true
+autostart=true
+autorestart=true
+
+[program:deployer-socketio]
+command=node socket.js
+directory=/var/www/deployer
+numprocs=1
+autostart=true
+autorestart=true
+environment=HOME="/var/www/deployer",NODE_ENV="production"
+stderr_logfile=/var/log/supervisor/deployer-socket-stderr.log
+stdout_logfile=/var/log/supervisor/deployer-socket-stdout.log
+stderr_logfile_maxbytes=1MB
+stdout_logfile_maxbytes=1MB
+
+[program:deployer-broadcast]
+command=php artisan queue:work --queue=deployer-default --sleep=3 --tries=1 --daemon
+directory=/var/www/deployer
+numprocs=1
+stderr_logfile=/var/log/supervisor/deployer-broadcast-stderr.log
+stdout_logfile=/var/log/supervisor/deployer-broadcast-stdout.log
+stderr_logfile_maxbytes=1MB
+stdout_logfile_maxbytes=1MB
+redirect_stderr=true
+autostart=true
+autorestart=true
+```
 
 Once created, simply restart supervisor with the following command
 
