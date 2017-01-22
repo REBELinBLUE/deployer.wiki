@@ -3,8 +3,8 @@ See the [CHANGELOG](https://github.com/REBELinBLUE/deployer/CHANGELOG.md) for a 
 ## Getting Started
 
 * [System Requirements](system-requirements)
-* [Installation](/docs/intro/installation.md)
-* [Upgrading](/docs/intro/upgrading.md)
+* [Installation](installation)
+* [Upgrading](upgrading)
 
 ## Using Deployer
 
