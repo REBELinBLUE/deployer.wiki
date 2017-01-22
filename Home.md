@@ -24,10 +24,10 @@ See the [CHANGELOG](https://github.com/REBELinBLUE/deployer/blob/release/CHANGEL
 
 ## Troubleshooting
 
-* [Common Issues](faq)
+* [Common Issues](common-issues)
 * Additional Options
 * Getting Help
 
 ## Contributing
 
-For information on contributing to Deployer see the [Contribution Guidelines](/.github/CONTRIBUTING.md).
+For information on contributing to Deployer see the [Contribution Guidelines](https://github.com/REBELinBLUE/deployer/blob/master/.github/CONTRIBUTING.md).
