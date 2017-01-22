@@ -1,4 +1,4 @@
-See the [CHANGELOG](https://github.com/REBELinBLUE/deployer/CHANGELOG.md) for a list of changes in each release.
+See the [CHANGELOG](https://github.com/REBELinBLUE/deployer/blob/release/CHANGELOG.md) for a list of changes in each release.
 
 ## Getting Started
 
