@@ -1,5 +1,3 @@
-# Deployer
-
 See the [CHANGELOG](/docs/CHANGELOG.md) for a list of changes in each release.
 
 ## Getting Started
