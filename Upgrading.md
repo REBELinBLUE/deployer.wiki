@@ -7,7 +7,8 @@ You will be notified with a prompt, as below, when there is an update available.
 
 ## Grab the code and update
 
-> **WARNING** You should make sure that there are no deployments currently in progress before attempting to update otherwise the deployment may fail.
+> **WARNING**
+> You should make sure that there are no deployments currently in progress before attempting to update otherwise the deployment may fail.
 
 1. Get the latest code
 
