@@ -24,7 +24,7 @@ See the [CHANGELOG](https://github.com/REBELinBLUE/deployer/blob/release/CHANGEL
 
 ## Troubleshooting
 
-* Common Issues
+* [Common Issues](faq)
 * Additional Options
 * Getting Help
 
