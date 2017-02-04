@@ -1,29 +1,29 @@
 # Dashboard
-[![Dashboard](http://www.phpdeployment.org/deployer/dashboard.png)](http://www.phpdeployment.org/deployer/dashboard.png)
+[![Dashboard](http://www.phpdeployment.org/screenshots/dashboard.png)](http://www.phpdeployment.org/screenshots/dashboard.png)
 
 # Project Details
-[![Project Details](http://www.phpdeployment.org/deployer/project.png)](http://www.phpdeployment.org/deployer/project.png)
+[![Project Details](http://www.phpdeployment.org/screenshots/project.png)](http://www.phpdeployment.org/screenshots/project.png)
 
 # Servers
-[![Servers](http://www.phpdeployment.org/deployer/servers.png)](http://www.phpdeployment.org/deployer/servers.png)
+[![Servers](http://www.phpdeployment.org/screenshots/servers.png)](http://www.phpdeployment.org/screenshots/servers.png)
 
 # Server Management
-[![Server Management](http://www.phpdeployment.org/deployer/edit-server.png)](http://www.phpdeployment.org/deployer/edit-server.png)
+[![Server Management](http://www.phpdeployment.org/screenshots/edit-server.png)](http://www.phpdeployment.org/screenshots/edit-server.png)
 
 # Commands
-[![Commands](http://www.phpdeployment.org/deployer/commands.png)](http://www.phpdeployment.org/deployer/commands.png)
+[![Commands](http://www.phpdeployment.org/screenshots/commands.png)](http://www.phpdeployment.org/screenshots/commands.png)
 
 # Command Hooks
-[![Command Hooks](http://www.phpdeployment.org/deployer/commands-list.png)](http://www.phpdeployment.org/deployer/commands-list.png)
+[![Command Hooks](http://www.phpdeployment.org/screenshots/commands-list.png)](http://www.phpdeployment.org/screenshots/commands-list.png)
 
 # Command Management
-[![Command Management](http://www.phpdeployment.org/deployer/edit-command.png)](http://www.phpdeployment.org/deployer/edit-command.png)
+[![Command Management](http://www.phpdeployment.org/screenshots/edit-command.png)](http://www.phpdeployment.org/screenshots/edit-command.png)
 
 # Notifications
-[![Notifications](http://www.phpdeployment.org/deployer/notifications.png)](http://www.phpdeployment.org/deployer/notifications.png)
+[![Notifications](http://www.phpdeployment.org/screenshots/notifications.png)](http://www.phpdeployment.org/screenshots/notifications.png)
 
 # Deployment
-[![Deployment](http://www.phpdeployment.org/deployer/deployment.png)](http://www.phpdeployment.org/deployer/deployment.png)
+[![Deployment](http://www.phpdeployment.org/screenshots/deployment.png)](http://www.phpdeployment.org/screenshots/deployment.png)
 
 # Console Output
-[![Console Output](http://www.phpdeployment.org/deployer/output.png)](http://www.phpdeployment.org/deployer/output.png)
+[![Console Output](http://www.phpdeployment.org/screenshots/output.png)](http://www.phpdeployment.org/screenshots/output.png)
