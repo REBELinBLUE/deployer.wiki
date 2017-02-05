@@ -3,7 +3,7 @@ However, please ensure you read the release notes for each specific release in c
 
 You will be notified with a prompt, as below, when there is an update available.
 
-![Update Available](http://www.rebelinblue.com/deployer/updates.png)
+![Update Available](https://www.phpdeployment.org/screenshots/updates.png)
 
 ## Grab the code and update
 
