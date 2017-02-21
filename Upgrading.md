@@ -14,7 +14,7 @@ You will be notified with a prompt, as below, when there is an update available.
 
 ```shell
 $ git fetch --all
-$ git checkout 0.0.40
+$ git checkout 0.0.41
  ```
 
 2. Update the  **dependencies**
