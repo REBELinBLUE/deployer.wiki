@@ -28,7 +28,7 @@ $ git clone https://github.com/REBELinBLUE/deployer.git deployer
 2. Checkout the latest release
 
 ```shell
-$ git checkout 0.0.40
+$ git checkout 0.0.41
 ```
 
 ## Run the installer
@@ -44,7 +44,6 @@ $ npm install --production
 
 ```shell
 $ chmod -R 777 storage
-$ chmod -R 777 public/upload
 ```
 
 3. Run the installer and follow the instructions
