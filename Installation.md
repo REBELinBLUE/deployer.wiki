@@ -28,7 +28,7 @@ $ git clone https://github.com/REBELinBLUE/deployer.git deployer
 2. Checkout the latest release
 
 ```shell
-$ git checkout 0.0.41
+$ git checkout 0.0.43
 ```
 
 ## Run the installer
