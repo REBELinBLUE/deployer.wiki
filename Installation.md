@@ -20,16 +20,16 @@ Zend Engine v3.0.0, Copyright (c) 1998-2016 Zend Technologies
 
 1. Clone the Deployer repository from [GitHub](https://github.com/REBELinBLUE/deployer) to a folder in the webroot of your server, e.g. `/var/www/deployer`. Launch a **terminal** or **console** and navigate to the webroot folder:
 
-```shell
-$ cd /var/www
-$ git clone https://github.com/REBELinBLUE/deployer.git deployer
-```
+  ```shell
+  $ cd /var/www
+  $ git clone https://github.com/REBELinBLUE/deployer.git deployer
+  ```
 
 2. Checkout the latest release
 
-```shell
-$ git checkout <latest release>
-```
+  ```shell
+  $ git checkout <latest release>
+  ```
 
 Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
 
