@@ -14,8 +14,10 @@ You will be notified with a prompt, as below, when there is an update available.
 
 ```shell
 $ git fetch --all
-$ git checkout 0.0.43
+$ git checkout <latest release>
  ```
+
+Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
 
 2. Update the  **dependencies**
 
