@@ -28,7 +28,7 @@ $ git clone https://github.com/REBELinBLUE/deployer.git deployer
 2. Checkout the latest release
 
 ```shell
-$ git checkout **latest release**
+$ git checkout <latest release>
 ```
 
 Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
