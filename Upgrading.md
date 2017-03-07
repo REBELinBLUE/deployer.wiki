@@ -12,22 +12,22 @@ You will be notified with a prompt, as below, when there is an update available.
 
 1. Get the latest code
 
-```shell
-$ git fetch --all
-$ git checkout <latest release>
+ ```shell
+ $ git fetch --all
+ $ git checkout <latest release>
  ```
 
 Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
 
 2. Update the  **dependencies**
 
-```shell
-$ composer install -o --no-dev
-$ npm install --production
-```
+ ```shell
+ $ composer install -o --no-dev
+ $ npm install --production
+ ```
 
 3. Run the updater
 
-```shell
-$ php artisan app:update
-```
+ ```shell
+ $ php artisan app:update
+ ```
