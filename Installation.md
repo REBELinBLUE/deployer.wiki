@@ -31,7 +31,7 @@ Zend Engine v3.0.0, Copyright (c) 1998-2016 Zend Technologies
  $ git checkout <latest release>
  ```
 
-Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
+ Please see the [latest release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version.
 
 ## Run the installer
 
