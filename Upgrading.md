@@ -17,7 +17,7 @@ You will be notified with a prompt, as below, when there is an update available.
  $ git checkout <latest release>
  ```
 
-Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
+ Please see the [Latest Release](https://github.com/REBELinBLUE/deployer/releases/latest) for the latest version
 
 2. Update the  **dependencies**
 
