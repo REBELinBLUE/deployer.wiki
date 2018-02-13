@@ -23,6 +23,5 @@
 
 ## Troubleshooting
 
-* [Common Issues](common-issues)
 * Additional Options
 * Getting Help
